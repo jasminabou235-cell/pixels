@@ -1,0 +1,36 @@
+#art{
+    display: table;
+    background-color: black;
+    border: 5px solid black;
+    border-spacing: 1px; 
+}
+.row{
+    display: table-row;
+
+}
+.pixel{
+    display: table-cell;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid black;
+}
+.color-cell{
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    border: 1px solid black;
+
+}
+.red{
+    background-color: red;
+}
+.blue{
+    background-color: blue;
+}
+.pink{
+    background-color: pink;
+}
+.purple{
+    background-color: purple;
+}
